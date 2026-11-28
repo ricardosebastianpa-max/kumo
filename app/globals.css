@@ -13,6 +13,7 @@
   --brand: #D64232;
   --brand-ink: #FFFFFF;
   --brand-deep: #A92E21;
+  --gold: #E9B949;
   --sky: #3FA9F5;
   --sky-deep: #1E86D1;
   --sky-soft: #E3F3FE;
@@ -51,7 +52,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #17161C; --paper-2: #211F28; --card: #1D1C23; --ink: #F3F1F7; --ink-2: #C3C0CE; --mute: #9C99A8;
-    --line: #33313D; --line-strong: #403D4B; --brand: #FF7A66; --brand-ink: #1A0E0B; --brand-deep: #C9483A; --sky: #5DB8F7; --sky-deep: #2C8ACB; --sky-soft: #1C2A38;
+    --line: #33313D; --line-strong: #403D4B; --brand: #FF7A66; --brand-ink: #1A0E0B; --brand-deep: #C9483A; --gold: #FFD25C; --sky: #5DB8F7; --sky-deep: #2C8ACB; --sky-soft: #1C2A38;
     --leaf: #4FD07D; --leaf-deep: #2E9C57; --sun: #FFD25C; --lacquer: #FF7A66; --lacquer-soft: #3A2320; --focus: #5DB8F7;
     --cat-dream: #E0B44A; --cat-reach: #F08A5D; --cat-target: #7AA2FF; --cat-safety: #4FC1B0;
     --conf-confirmed: #4FC1B0; --conf-estimated: #F0B45D; --conf-unverified: #F08A5D;
@@ -66,7 +67,7 @@
   --k-deadline: #F08080; --k-exam: #B69CFF; --k-registration: #7AA2FF; --k-window: #4FC1B0; --k-task: #F2EEE6;
   --k-milestone: #E0B44A; --k-interview: #F0B45D; --k-study_block: #5FC6DA; --k-personal: #9AA0AE; --k-event: #B8C0CF;
   --paper: #17161C; --paper-2: #211F28; --card: #1D1C23; --ink: #F3F1F7; --ink-2: #C3C0CE; --mute: #9C99A8;
-    --line: #33313D; --line-strong: #403D4B; --brand: #FF7A66; --brand-ink: #1A0E0B; --brand-deep: #C9483A; --sky: #5DB8F7; --sky-deep: #2C8ACB; --sky-soft: #1C2A38;
+    --line: #33313D; --line-strong: #403D4B; --brand: #FF7A66; --brand-ink: #1A0E0B; --brand-deep: #C9483A; --gold: #FFD25C; --sky: #5DB8F7; --sky-deep: #2C8ACB; --sky-soft: #1C2A38;
     --leaf: #4FD07D; --leaf-deep: #2E9C57; --sun: #FFD25C; --lacquer: #FF7A66; --lacquer-soft: #3A2320; --focus: #5DB8F7;
   --cat-dream: #E0B44A; --cat-reach: #F08A5D; --cat-target: #7AA2FF; --cat-safety: #4FC1B0;
   --conf-confirmed: #4FC1B0; --conf-estimated: #F0B45D; --conf-unverified: #F08A5D;
@@ -129,10 +130,17 @@ body { font-weight: 550; }
 .perf { background-image: radial-gradient(circle, var(--line) 1.5px, transparent 1.6px); background-size: 10px 4px; background-repeat: repeat-x; background-position: center; height: 4px; }
 
 /* Friendly 3D: cards and controls sit on a solid bottom edge; pressing pushes them down */
-.rounded-2xl.border, .rounded-\[var\(--radius-card\)\].border, .rounded-\[20px\].border, .rounded-\[22px\].border { border-width: 2px; box-shadow: 0 3px 0 var(--line-strong); }
+.rounded-2xl.border, .rounded-\[var\(--radius-card\)\].border, .rounded-\[20px\].border, .rounded-\[22px\].border { border-width: 2px; box-shadow: var(--shadow-1); }
 .btn3d { box-shadow: 0 4px 0 var(--edge, var(--line-strong)); transition: transform .08s ease-out, box-shadow .08s ease-out, background-color .15s; }
 .btn3d:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge, var(--line-strong)); }
 @keyframes kumo-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
 .bob { animation: kumo-bob 3.2s ease-in-out infinite; }
 @keyframes kumo-blink { 0%, 92%, 100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
 .blink { transform-origin: center; transform-box: fill-box; animation: kumo-blink 4.5s infinite; }
+
+/* Academic details: eyebrows in small caps, section titles with a hairline rule, refined cards */
+.eyebrow { font-size: .8125rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--sky-deep); }
+.label-sc { font-size: .72rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.section-title { font-size: 1.5rem; }
+.card-x { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius-card); box-shadow: 0 4px 0 var(--line-strong); }
+a.card-x { transition: transform .08s ease-out, box-shadow .08s; } a.card-x:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line-strong); }

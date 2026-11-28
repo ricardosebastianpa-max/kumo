@@ -44,7 +44,7 @@ export async function copilotTurn(history: { role: "user" | "assistant"; content
     hoy: dateInZone(now, tz), paginaActual: path,
     universidades: unis.map(({ i, score }) => [i.id, i.slug, i.name, i.city, score?.total, score?.category, (i.finance as { tuitionYear?: number } | null)?.tuitionYear ?? null]),
     paisesBecas: [...new Set(schs.map((x) => x.country).filter(Boolean))],
-    becas: schs.slice(0, 200).map((x) => [x.slug, x.name, x.country]),
+    becas: schs.slice(0, 160).map((x) => [x.slug, x.name.slice(0, 60), x.country]),
     proximasFechas: events.map((e) => [e.title, e.kind, dateInZone(e.at, tz), e.prio, e.conf, !!e.done]),
     miLista: list.filter((l) => l.status !== "exploring").map((l) => [l.label, l.status]),
   };
@@ -58,7 +58,7 @@ Máximo 1 navigate y 3 acciones en total. Usa solo slugs, ids y países que exis
 ${ROUTES}`;
   const convo = h.map((m) => `${m.role === "user" ? "Estudiante" : "Kumo"}: ${m.content}`).join("\n");
   let raw: string | null;
-  try { raw = await askModel(ws, system, `Datos de la app (JSON):\n${JSON.stringify(snapshot)}\n\nConversación:\n${convo}`); }
+  try { raw = await askModel(ws, system, `Datos de la app (JSON):\n${JSON.stringify(snapshot)}\n\nConversación:\n${convo}`, { json: true }); }
   catch (e) { const msg = e instanceof Error ? e.message : String(e); console.error("[copilot]", msg); return { ok: false, error: msg.replace(/sk-[\w-]+/g, "sk-…") }; }
   if (raw === null) return { ok: false, off: true };
   const m = raw.match(/\{[\s\S]*\}/);
@@ -77,4 +77,13 @@ export async function copilotShortlist(kind: "institution" | "scholarship", slug
   if (!r) throw new Error("not found");
   const { setStage } = await import("./list");
   await setStage(kind, r.id, stage);
+}
+
+/** Owner self-check from the settings card: one tiny request, returns the provider's exact answer or error. */
+export async function testAi(): Promise<{ ok: boolean; message: string }> {
+  const ctx = await requireWorkspace();
+  try {
+    const r = await askModel(ctx.workspace.id, "Responde solo con: OK", "ping", { maxTokens: 10 });
+    return r === null ? { ok: false, message: "No hay clave conectada." } : { ok: true, message: `Respuesta: ${r.slice(0, 80)}` };
+  } catch (e) { return { ok: false, message: (e instanceof Error ? e.message : String(e)).replace(/sk-[\w-]+/g, "sk-…") }; }
 }

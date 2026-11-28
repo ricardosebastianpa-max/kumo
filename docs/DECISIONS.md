@@ -94,3 +94,12 @@ A happy cloud face in the bottom-right corner opens a chat on every screen. Each
 
 ## ADR-029 CSCA module with hard-wired videos
 The study sheets exported to CSV had lost their hyperlinks, so resources pointed at searches. The owner's Excel carries the real links (224 of 226). `scripts/build-csca-data.ts` merges them (YouTube search resolution only fills the 2 gaps) into `lib/csca/data.ts`, committed, so the module needs no import and never searches at runtime. `/app/csca` replaces `/app/study`: Chinese-themed (lacquer red, gold, xiangyun clouds, lanterns, phase numerals 第一阶段…, a 完成 seal for finished steps), with a click-to-load `youtube-nocookie` player for videos and playlists. Progress (done/notes) stays in `study_resource`, created on first visit.
+
+## ADR-030 — Europe scholarships pack (adapter + auto-load)
+`lib/seed/adapters/europe.ts` converts `scholarships_europe.json` into a canonical SeedPack (structured coverage, Nicaragua eligibility, layer, status). `contexto_pais` entries become scope `context` and render as country notes, not cards. Entries tagged `ya-en-licenciatura` whose name already exists are skipped. `ensureEurope` imports it once per workspace (idempotent by slug).
+
+## ADR-031 — Journey engine and a single next step
+`lib/server/journey.ts` defines 8 stations, each with an explicit done rule, progress and detail, plus one `NextAction`. Today leads with that next step (one big CTA); Mi ruta shows the same stations as a vertical path. One source of truth means every screen answers "what do I do now?" the same way.
+
+## ADR-032 — Navigation: 6 primary destinations
+Desktop: Hoy, Mi ruta, Explorar, Mi lista, CSCA, Calendario; then "Tu proceso"; secondary tools are compact tiles. Mobile: Hoy, Mi ruta, CSCA, Explorar, Más. This cuts decision load for a first-time user.

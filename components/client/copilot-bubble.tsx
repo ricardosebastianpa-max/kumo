@@ -37,7 +37,9 @@ export function CopilotBubble({ aiOn, timezone }: { aiOn: boolean; timezone: str
     const history: Msg[] = [...msgs, { role: "user", content: text.trim() }];
     setMsgs(history); setQ("");
     start(async () => {
-      const r = await copilotTurn(history.map(({ role, content }) => ({ role, content })), path);
+      let r: Awaited<ReturnType<typeof copilotTurn>>;
+      try { r = await copilotTurn(history.map(({ role, content }) => ({ role, content })), path); }
+      catch (e) { r = { ok: false, error: e instanceof Error ? e.message : "timeout" }; }
       if (!r.ok) { setMsgs((m) => [...m, { role: "assistant", content: r.off ? L.off : `${L.error}${r.error ? `\n\n(${r.error})` : ""}` }]); return; }
       const nav = r.actions?.find((a) => a.type === "navigate") as Extract<CopilotAction, { type: "navigate" }> | undefined;
       setMsgs((m) => [...m, { role: "assistant", content: r.text ?? "", actions: r.actions?.filter((a) => a.type !== "navigate") }]);
@@ -60,28 +62,28 @@ export function CopilotBubble({ aiOn, timezone }: { aiOn: boolean; timezone: str
       {open && (
         <section role="dialog" aria-label={L.title} className="enter fixed inset-x-3 bottom-40 z-50 flex max-h-[70dvh] flex-col overflow-hidden rounded-3xl border-2 border-line bg-card shadow-[0_6px_0_var(--line-strong)] sm:inset-x-auto sm:right-6 sm:w-[400px] lg:bottom-28">
           <header className="flex items-center gap-3 border-b-2 border-line bg-[var(--sky-soft)] px-4 py-3">
-            <KumoFace size={36} mood={pending ? "thinking" : "happy"} /><p className="flex-1 text-lg font-black">{L.title}</p>
+            <KumoFace size={36} mood={pending ? "thinking" : "happy"} /><p className="flex-1 text-lg font-bold">{L.title}</p>
             <button type="button" onClick={() => setOpen(false)} aria-label={L.close} className="grid size-10 place-items-center rounded-xl hover:bg-card"><X size={18} aria-hidden /></button>
           </header>
           <div className="grid flex-1 content-start gap-3 overflow-y-auto p-4" aria-live="polite">
-            <p className="max-w-[90%] rounded-2xl rounded-tl-md bg-paper-2 px-4 py-3 font-semibold">{aiOn ? L.hi : L.off}</p>
-            {!aiOn && <Link href="/app/copilot" onClick={() => setOpen(false)} className="btn3d justify-self-start rounded-2xl bg-[var(--sky)] px-4 py-2.5 font-extrabold text-white [--edge:var(--sky-deep)]">{L.connect}</Link>}
+            <p className="max-w-[90%] rounded-2xl rounded-tl-md bg-paper-2 px-4 py-3 font-bold">{aiOn ? L.hi : L.off}</p>
+            {!aiOn && <Link href="/app/copilot" onClick={() => setOpen(false)} className="btn3d justify-self-start rounded-2xl bg-[var(--sky)] px-4 py-2.5 font-bold text-white [--edge:var(--sky-deep)]">{L.connect}</Link>}
             {aiOn && msgs.length === 0 && <div className="flex flex-wrap gap-2">{L.chips.map((c) => <button key={c} type="button" onClick={() => send(c)} className="btn3d rounded-2xl border-2 border-line bg-card px-3 py-2 text-sm font-bold">{c}</button>)}</div>}
             {msgs.map((m, mi) => (
               <div key={mi} className={`grid max-w-[90%] gap-2 ${m.role === "user" ? "justify-self-end" : ""}`}>
-                <p className={`whitespace-pre-wrap rounded-2xl px-4 py-3 font-semibold ${m.role === "user" ? "rounded-tr-md bg-[var(--sky)] text-white" : "rounded-tl-md bg-paper-2"}`}>{m.content}</p>
+                <p className={`whitespace-pre-wrap rounded-2xl px-4 py-3 font-bold ${m.role === "user" ? "rounded-tr-md bg-[var(--sky)] text-white" : "rounded-tl-md bg-paper-2"}`}>{m.content}</p>
                 {m.actions?.map((a, i) => (
-                  <button key={i} type="button" disabled={pending} onClick={() => run(a, i, mi)} className="btn3d justify-self-start rounded-2xl bg-[var(--leaf)] px-4 py-2 text-sm font-extrabold text-white [--edge:var(--leaf-deep)]">
+                  <button key={i} type="button" disabled={pending} onClick={() => run(a, i, mi)} className="btn3d justify-self-start rounded-2xl bg-[var(--leaf)] px-4 py-2 text-sm font-bold text-white [--edge:var(--leaf-deep)]">
                     {L.confirm}: {a.label ?? (a.type === "task" ? `${a.title} · ${a.date}` : a.type === "shortlist" ? `${a.slug} → ${a.stage}` : "")}
                   </button>
                 ))}
               </div>
             ))}
-            {pending && <p className="w-16 rounded-2xl bg-paper-2 px-4 py-3 text-center font-black tracking-widest text-mute">···</p>}
+            {pending && <p className="w-16 rounded-2xl bg-paper-2 px-4 py-3 text-center font-bold tracking-widest text-mute">···</p>}
             <div ref={end} />
           </div>
           <form onSubmit={(e) => { e.preventDefault(); send(q); }} className="flex gap-2 border-t-2 border-line p-3">
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={L.ph} aria-label={L.ph} disabled={!aiOn} className="min-h-12 flex-1 rounded-2xl border-2 border-line bg-card px-4 font-semibold outline-none focus:border-[var(--sky)]" data-testid="copilot-input" />
+            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={L.ph} aria-label={L.ph} disabled={!aiOn} className="min-h-12 flex-1 rounded-2xl border-2 border-line bg-card px-4 font-bold outline-none focus:border-[var(--sky)]" data-testid="copilot-input" />
             <button type="submit" disabled={!aiOn || pending || !q.trim()} aria-label="Enviar" className="btn3d grid size-12 place-items-center rounded-2xl bg-[var(--sky)] text-white [--edge:var(--sky-deep)] disabled:opacity-40"><ArrowUp size={20} strokeWidth={3} aria-hidden /></button>
           </form>
         </section>

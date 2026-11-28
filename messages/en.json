@@ -216,10 +216,11 @@
     "export": "Export my data",
     "groups": {
       "main": "Main",
-      "process": "Process",
+      "process": "Tu proceso",
       "studyG": "Study",
-      "familyG": "Family & settings"
-    }
+      "familyG": "More tools"
+    },
+    "roadmap": "My roadmap"
   },
   "kinds": {
     "deadline": "Deadline",

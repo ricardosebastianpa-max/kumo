@@ -14,6 +14,7 @@ import { importSeedPack, type ImportResult } from "@/lib/seed/import";
 import { convertCentro, type CentroFiles } from "@/lib/seed/adapters/centro-v0";
 import { PackPack } from "@/lib/seed/schema";
 import { studyFromCsv } from "@/lib/seed/adapters/study-csv";
+import { convertEurope, isEuropePack } from "@/lib/seed/adapters/europe";
 import { emailEnabled, layout, sendMail } from "@/lib/email";
 
 /** Public origin of the current request, so share links work on any domain. */
@@ -53,7 +54,9 @@ function toPack(files: Record<string, unknown>) {
     if (!csv.length) throw new Error("unrecognised");
     return PackPack.parse({ schemaVersion: 1, slug: "study-library", version: new Date().toISOString().slice(0, 10), title: "Biblioteca de estudio", studyResources: csv });
   }
-  const pack = toPackJson(json);
+  const eu = Object.values(json).find(isEuropePack);
+  if (eu && Object.keys(json).length === 1) return PackPack.parse(convertEurope(eu));
+  const pack = toPackJson(Object.fromEntries(Object.entries(json).filter(([, v]) => !isEuropePack(v))));
   return { ...pack, studyResources: [...pack.studyResources, ...csv] };
 }
 function toPackJson(files: Record<string, unknown>) {

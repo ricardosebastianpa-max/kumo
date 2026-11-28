@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
-import { BookOpen, Bot, CalendarPlus, ClipboardCheck, Download, FileText, Gauge, HeartHandshake, NotebookPen, Palette, Timer, TrendingUp, Upload, UserRoundPen, Users } from "lucide-react";
+import { CalendarDays, Heart, Bot, CalendarPlus, ClipboardCheck, Download, FileText, Gauge, HeartHandshake, NotebookPen, Palette, Timer, TrendingUp, Upload, UserRoundPen, Users } from "lucide-react";
 import { requireWorkspace } from "@/lib/server/session";
 import { can } from "@/lib/domain/permissions";
 import { Card } from "@/components/ui";
@@ -12,11 +12,12 @@ export default async function More() {
   const [t, tc] = await Promise.all([getTranslations("nav"), getTranslations("common")]);
   const owner = can(ctx.actor, "manage", { workspaceId: ctx.workspace.id, module: "members" });
   const links = [
+    { href: "/app/calendar", label: t("calendar"), icon: CalendarDays },
+    { href: "/app/list", label: t("list"), icon: Heart },
     { href: "/app/applications", label: t("applications"), icon: ClipboardCheck },
     { href: "/app/documents", label: t("documents"), icon: FileText },
     { href: "/app/people", label: t("people"), icon: UserRoundPen },
     { href: "/app/family", label: t("family"), icon: HeartHandshake },
-    { href: "/app/csca", label: t("study"), icon: BookOpen },
     { href: "/app/progress", label: t("progress"), icon: TrendingUp },
     { href: "/app/focus", label: t("focus"), icon: Timer },
     { href: "/app/essays", label: t("essays"), icon: NotebookPen },
@@ -34,7 +35,7 @@ export default async function More() {
           return (
             <Link key={href} href={href} className="btn3d grid min-h-28 content-between gap-3 rounded-3xl border-2 border-line bg-card p-4">
               <span className="grid size-11 place-items-center rounded-2xl" style={{ background: `color-mix(in srgb, ${c} 18%, transparent)` }}><Icon size={24} strokeWidth={2.25} aria-hidden style={{ color: c }} /></span>
-              <span className="font-extrabold leading-tight">{label}</span>
+              <span className="font-bold leading-tight">{label}</span>
             </Link>
           );
         })}

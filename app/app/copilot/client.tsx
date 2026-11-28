@@ -2,6 +2,7 @@
 import { useTranslations } from "next-intl";
 import { useState, useTransition } from "react";
 import { askCopilot, saveAiKey } from "@/app/actions/plan";
+import { testAi } from "@/app/actions/copilot";
 import { useRouter } from "next/navigation";
 import { useToast } from "@/components/client/toast";
 import { Kumo } from "@/components/kumo";
@@ -53,6 +54,18 @@ function KeyCard({ status }: { status: Status }) {
         <p id="model-hint" className="text-xs text-mute">{t("modelHint")}</p>
         <Button type="submit" disabled={pending || key.trim().length < 20} className="justify-self-start">{t("connect")}</Button>
       </form>
+      {status.on && <TestButton />}
     </Card>
+  );
+}
+
+function TestButton() {
+  const [res, setRes] = useState<{ ok: boolean; message: string } | null>(null);
+  const [pending, start] = useTransition();
+  return (
+    <div className="grid gap-2">
+      <Button type="button" variant="secondary" disabled={pending} className="justify-self-start" onClick={() => start(async () => { try { setRes(await testAi()); } catch (e) { setRes({ ok: false, message: e instanceof Error ? e.message : "timeout" }); } })}>{pending ? "Probando…" : "Probar conexión"}</Button>
+      {res && <p role="status" className={`rounded-xl p-3 text-sm font-bold ${res.ok ? "bg-[color-mix(in_srgb,var(--leaf)_15%,transparent)] text-[var(--leaf-deep)]" : "bg-lacquer-soft text-[var(--lacquer)]"}`}>{res.ok ? "Funciona. " : "Falló: "}{res.message}</p>}
+    </div>
   );
 }

@@ -1,0 +1,4405 @@
+{
+ "seed_pack": {
+  "slug": "becas-europa-2027",
+  "name": "Becas Europa – licenciatura 2027-28",
+  "version": "1.0.0",
+  "created_at": "2026-11-28",
+  "locale": "es",
+  "student_context": "Nicaragüense, licenciatura (CS / negocios), ingreso 2027",
+  "description": "Mapa de becas de licenciatura en Europa en 4 capas (universidad, gobierno, institución pública/regional, fundación/organización), con parciales, contexto de matrícula por país y descartadas marcadas.",
+  "counts": {
+   "scholarships": 94,
+   "events": 16
+  },
+  "import_rules": [
+   "upsert por slug (prefijo eu-)",
+   "kind=contexto_pais no es una beca: mostrar como nota de país en la ficha de institución/país",
+   "status=descartada se importa pero oculto por defecto (filtro 'Ver descartadas')",
+   "confidence 'estimada' o 'por verificar' debe generar recordatorio de verificación antes de la fecha",
+   "tag ya-en-licenciatura: puede duplicar una entrada de scholarships_global.json; deduplicar por nombre o enlazar"
+  ]
+ },
+ "scholarships": [
+  {
+   "slug": "eu-alemania-deutschlandstipendium-tu-munchen",
+   "kind": "beca",
+   "name": "Deutschlandstipendium – TU München",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€300/mes (mitad Estado federal, mitad patrocinador privado), 1 año renovable",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 300,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés o alemán según programa"
+   },
+   "deadline": {
+    "label": "Verano 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, Informática, Management",
+   "how_to_apply": "Se postula en la propia universidad (algunas aceptan recién admitidos)",
+   "notes": "Abierta a todas las nacionalidades y compatible con otras becas. Complemento, no cubre todo.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.deutschlandstipendium.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-alemania-deutschlandstipendium-hu-berlin",
+   "kind": "beca",
+   "name": "Deutschlandstipendium – HU Berlin",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€300/mes, 1 año renovable",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 300,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Mayormente alemán"
+   },
+   "deadline": {
+    "label": "6 dic 2026",
+    "date": "2026-12-06",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera",
+   "how_to_apply": "Portal de la universidad (9 nov – 6 dic 2026)",
+   "notes": "Esta ronda es para estudiantes ya inscritos; sirve de referencia para 2027.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.hu-berlin.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-deutschlandstipendium-univ-stuttgart",
+   "kind": "beca",
+   "name": "Deutschlandstipendium – Univ. Stuttgart",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€300/mes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 300,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán / inglés"
+   },
+   "deadline": {
+    "label": "~dic 2026",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, Informática",
+   "how_to_apply": "Portal de la universidad",
+   "notes": "Baden-Württemberg cobra €1,500/semestre a no-UE; la beca ayuda a compensar.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.uni-stuttgart.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-alemania-deutschlandstipendium-univ-freiburg",
+   "kind": "beca",
+   "name": "Deutschlandstipendium – Univ. Freiburg",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€300/mes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 300,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán / inglés"
+   },
+   "deadline": {
+    "label": "31 mar 2027",
+    "date": "2027-03-31",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera",
+   "how_to_apply": "Portal de la universidad",
+   "notes": "Una de las pocas con cierre en primavera; revisar si acepta primer ingreso.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://uni-freiburg.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-constructor-university-full-tuition-talent-scholarship",
+   "kind": "beca",
+   "name": "Constructor University – Full Tuition Talent Scholarship",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "matricula_100",
+    "summary": "100% de matrícula; no cubre vida. Becas extra por necesidad. Vivienda ~€8,000/año",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Rondas de admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Computer Science, Data Science, Management (Bremen)",
+   "how_to_apply": "Se evalúa con la solicitud; añadir formulario de necesidad",
+   "notes": "Privada en inglés. Combinar con ayuda por necesidad para cubrir vivienda.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://constructor.university",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-bard-college-berlin-ayuda-por-necesidad",
+   "kind": "beca",
+   "name": "Bard College Berlin – ayuda por necesidad",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "20–100% de la tarifa integral; ~80% de alumnos recibe ayuda. Tarifa externa ~€27,500",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Rondas de admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Economía, política, humanidades",
+   "how_to_apply": "Formulario de ayuda financiera junto con la solicitud",
+   "notes": "Liberal arts pequeña; buena para perfiles con ensayo fuerte.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://berlin.bard.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-code-university-berlin-becas",
+   "kind": "beca",
+   "name": "CODE University Berlin – becas",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Matrícula ~€1,250/mes; nuevas becas parciales",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Rondas de admisión",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Software Engineering, Product Management",
+   "how_to_apply": "Admisión por proyecto/portafolio",
+   "notes": "Muy práctica y tech; cara sin beca.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://code.berlin",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-alemania-friedrich-ebert-stiftung-fes",
+   "kind": "beca",
+   "name": "Friedrich-Ebert-Stiftung (FES)",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€992/mes + extras",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 992,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán requerido"
+   },
+   "deadline": {
+    "label": "Continuo",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera",
+   "how_to_apply": "Solo una vez inscrito en Alemania",
+   "notes": "Segunda etapa: no sirve para entrar, sí para sostenerse después.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.fes.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-heinrich-boll-kaad-konrad-adenauer",
+   "kind": "beca",
+   "name": "Heinrich Böll / KAAD / Konrad Adenauer",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Para internacionales solo máster/doctorado. Anotada para descartar.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.boell.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-contexto-universidades-publicas",
+   "kind": "contexto_pais",
+   "name": "Contexto: universidades públicas",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "contexto",
+    "summary": "Mayoría sin matrícula (solo cuota semestral). TUM €2,300–3,400/semestre desde 2027/28 con exenciones; Baden-Württemberg €1,500/semestre",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán mayoritario en pregrado"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Muchas carreras en alemán",
+   "how_to_apply": "uni-assist / Studienkolleg",
+   "notes": "Verificar si el bachillerato nicaragüense requiere Studienkolleg o un año universitario previo.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.daad.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-francia-contexto-matricula-publica-no-ue",
+   "kind": "contexto_pais",
+   "name": "Contexto: matrícula pública no-UE",
+   "country": "Francia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "parcial_exencion",
+    "summary": "Licenciatura no-UE €2,895/año desde 2026-27; universidades pueden eximir hasta 30% (25% en 2027-28)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Mayormente francés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera",
+   "how_to_apply": "Campus France – Études en France",
+   "notes": "Barata incluso sin beca; idioma es la barrera principal.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.campusfrance.org",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-francia-sciences-po-becas-boutmy-pregrado",
+   "kind": "beca",
+   "name": "Sciences Po – Becas Boutmy (pregrado)",
+   "country": "Francia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "~300 becas al año; reducción parcial de matrícula por mérito",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés o francés"
+   },
+   "deadline": {
+    "label": "13 ene 2027",
+    "date": "2027-01-13",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Ciencias políticas, economía, sociales",
+   "how_to_apply": "Marcar la beca en la solicitud de admisión",
+   "notes": "Antes estaba en Excluidas por ser parcial; ahora entra al mapa.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.sciencespo.fr",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-francia-ecole-polytechnique-bachelor-becas",
+   "kind": "beca",
+   "name": "École Polytechnique – Bachelor (becas)",
+   "country": "Francia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Becas por excelencia y por necesidad",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Matemáticas, CS, economía",
+   "how_to_apply": "Con la solicitud de admisión",
+   "notes": "Ya está en la pestaña Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://programmes.polytechnique.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-francia-eiffel-excellence",
+   "kind": "beca",
+   "name": "Eiffel Excellence",
+   "country": "Francia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo máster/doctorado.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.campusfrance.org",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-nl-scholarship",
+   "kind": "beca",
+   "name": "NL Scholarship",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "parcial",
+    "summary": "€5,000 una sola vez (primer año)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Feb–may 2027 según universidad",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera en U participantes",
+   "how_to_apply": "A través de cada universidad participante",
+   "notes": "Convocatoria 2027-28 abierta. Pequeña, pero combinable con becas propias.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.studyinnl.org",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-uva-amsterdam-merit-scholarship-bachelor",
+   "kind": "beca",
+   "name": "UvA – Amsterdam Merit Scholarship (bachelor)",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "€6,000/año, hasta €18,000 en total",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "15 ene / 1 mar 2027",
+    "date": "2027-01-15",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Economía, business, ciencias",
+   "how_to_apply": "Formulario de beca tras aplicar al programa",
+   "notes": "Dos fechas según programa.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.uva.nl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-amsterdam-university-college-asf",
+   "kind": "beca",
+   "name": "Amsterdam University College – ASF",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "completa",
+    "summary": "Hasta €26,000 para no-EEE (matrícula y parte de vida)",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null,
+    "amount_per_year_max": {
+     "amount": 26000,
+     "currency": "EUR"
+    }
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión (ene 2027)",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Liberal arts & sciences (incluye CS/economía)",
+   "how_to_apply": "Solicitud de beca con la admisión",
+   "notes": "Una de las pocas casi-completas en NL.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.auc.nl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-erasmus-rotterdam-rsm-iba-excelencia",
+   "kind": "beca",
+   "name": "Erasmus Rotterdam – RSM IBA excelencia",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Matrícula reducida a ~€2,694 (nivel UE)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "International Business Administration",
+   "how_to_apply": "Solicitud dentro del proceso IBA",
+   "notes": "Top en negocios en Europa.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.rsm.nl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-erasmus-rotterdam-nl-scholarship-eur",
+   "kind": "beca",
+   "name": "Erasmus Rotterdam – NL Scholarship EUR",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "€5,000–10,000",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, business, otros",
+   "how_to_apply": "Portal EUR",
+   "notes": "Versión ampliada de la NL Scholarship.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.eur.nl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-paises-bajos-maastricht-um-nl-global-studies-scholarship",
+   "kind": "beca",
+   "name": "Maastricht – UM NL Global Studies Scholarship",
+   "country": "Países Bajos",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Parcial (combina con NL Scholarship)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "1 feb 2027",
+    "date": "2027-02-01",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Global Studies",
+   "how_to_apply": "Portal de becas UM",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.maastrichtuniversity.nl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-italia-becas-regionales-dsu-lombardia-lazio-toscana-emilia-romagna-pie",
+   "kind": "beca",
+   "name": "Becas regionales DSU (Lombardía, Lazio, Toscana, Emilia-Romagna, Piemonte…)",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "gobierno_regional",
+   "layer_label": "Institución pública / regional",
+   "coverage": {
+    "type": "completa",
+    "summary": "~€7,000–8,200/año + exención de matrícula + residencia y comedor",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": true,
+    "meals": true,
+    "monthly_stipend": {
+     "amount_per_year_range": [
+      7000,
+      8200
+     ],
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés o italiano"
+   },
+   "deadline": {
+    "label": "Jun–sep 2027",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Cualquier carrera en universidad pública",
+   "how_to_apply": "Ente regional (DSU, EDISU, ER.GO, Laziodisco) tras la preinscripción",
+   "notes": "Requisito ISEE parificato ≤ €28,339.88 con documentos de ingresos familiares legalizados. Mejor relación costo-beneficio de Europa.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.universitaly.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-italia-bocconi4access-2027-28",
+   "kind": "beca",
+   "name": "Bocconi4Access 2027-28",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Exención 100% / 80–60% / 40–20% según necesidad y mérito",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Por rondas",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Economía, management, CS & IA",
+   "how_to_apply": "Con la solicitud de admisión",
+   "notes": "Ya en Licenciatura. Postular en la primera ronda.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.unibocconi.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-italia-milano-bicocca-bisp",
+   "kind": "beca",
+   "name": "Milano-Bicocca – BISP",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "completa",
+    "summary": "€10,000/año + matrícula, 3 años; 5 por programa en inglés",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount_per_year": 10000,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Programas en inglés (economía, CS)",
+   "how_to_apply": "Convocatoria propia",
+   "notes": "No combinable con DSU.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.unimib.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-ca-foscari-honours-scholarships",
+   "kind": "beca",
+   "name": "Ca' Foscari – Honours Scholarships",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "8 becas de €10,000/año por 3 años",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount_per_year": 10000,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, management, digital",
+   "how_to_apply": "Convocatoria propia",
+   "notes": "Muy competitiva (8 plazas).",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.unive.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-unitrento-becas-internacionales",
+   "kind": "beca",
+   "name": "UniTrento – becas internacionales",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Hasta €6,000 + exención de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "CS, ingeniería, economía",
+   "how_to_apply": "Convocatoria propia",
+   "notes": "Fuerte en CS.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.unitn.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-luiss-becas-para-no-ue",
+   "kind": "beca",
+   "name": "LUISS – becas para no-UE",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "12 becas: exención total o parcial",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "~20 abr 2027",
+    "date": "2027-04-20",
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, management, política",
+   "how_to_apply": "Convocatoria propia",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.luiss.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-sapienza-roma-matricula-baja-wanted-the-best",
+   "kind": "beca",
+   "name": "Sapienza Roma – matrícula baja + Wanted the Best",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Matrícula €300–1,500/año; premios de excelencia",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / italiano"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "CS, ingeniería, economía",
+   "how_to_apply": "Portal Sapienza",
+   "notes": "Pública muy barata.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.uniroma1.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-politecnico-di-torino-topolito",
+   "kind": "beca",
+   "name": "Politecnico di Torino – TOPoliTO",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Becas de bachelor por mérito",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / italiano"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, CS",
+   "how_to_apply": "Con la admisión",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.polito.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-politecnico-di-milano-becas-nuevos-bsc-dsu",
+   "kind": "beca",
+   "name": "Politecnico di Milano – becas nuevos BSc + DSU",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "14 becas para BSc nuevos; resto vía DSU",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, CS",
+   "how_to_apply": "Con la admisión + DSU",
+   "notes": "Antes en Excluidas; ahora entra por las nuevas becas.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.polimi.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-italia-escuelas-de-excelencia-sns-sant-anna-collegio-superiore-iuss-pa",
+   "kind": "beca",
+   "name": "Escuelas de excelencia (SNS, Sant'Anna, Collegio Superiore, IUSS, Padua Excellence)",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "completa",
+    "summary": "Alojamiento, comida y matrícula",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": true,
+    "meals": true,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Italiano mayormente"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Examen de ingreso propio",
+   "notes": "Ya en Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.sns.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-italia-invest-your-talent-in-italy-maeci",
+   "kind": "beca",
+   "name": "Invest Your Talent in Italy / MAECI",
+   "country": "Italia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo máster.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://studyinitaly.esteri.it",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-espana-ie-university-becas",
+   "kind": "beca",
+   "name": "IE University – becas",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "Direct 10–30%; IE Awards 10–60%; IE Foundation hasta matrícula completa",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Por rondas",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Business, CS & IA, Economía",
+   "how_to_apply": "Solicitud de beca tras la admisión",
+   "notes": "Privada cara; solo viable con beca alta.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.ie.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-espana-universidad-de-salamanca-becas-santander-latinoamerica",
+   "kind": "beca",
+   "name": "Universidad de Salamanca – Becas Santander Latinoamérica",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "completa",
+    "summary": "50 becas de grado para latinoamericanos; cobertura completa al renovar",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Español"
+   },
+   "deadline": {
+    "label": "~may 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Convocatoria USAL",
+   "notes": "En español: ventaja clara para ti.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.usal.es",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-espana-comillas-reducciones-de-matricula",
+   "kind": "beca",
+   "name": "Comillas – reducciones de matrícula",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Reducciones por mérito/necesidad",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Español / inglés"
+   },
+   "deadline": {
+    "label": "5 may 2027",
+    "date": "2027-05-05",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "ADE, ingeniería, derecho",
+   "how_to_apply": "Solicitud 3 mar – 5 may",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.comillas.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-espana-universidad-de-navarra-alumni-fernandez-holmann",
+   "kind": "beca",
+   "name": "Universidad de Navarra – Alumni / Fernández Holmann",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Alumni: requiere nota ≥ 8.5. Fernández Holmann ya en Licenciatura",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Español / inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, ADE, ingeniería",
+   "how_to_apply": "Con la admisión",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.unav.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-espana-deusto-becas-santander",
+   "kind": "beca",
+   "name": "Deusto – becas Santander",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Parcial",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Español"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "ADE, ingeniería",
+   "how_to_apply": "Convocatoria propia",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.deusto.es",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-espana-fundacion-carolina-oij-uoc",
+   "kind": "beca",
+   "name": "Fundación Carolina / OIJ / UOC",
+   "country": "España",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo posgrado.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.fundacioncarolina.es",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-st-andrews-international-excellence-necesidad",
+   "kind": "beca",
+   "name": "St Andrews – International Excellence + necesidad",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "matricula_100",
+    "summary": "1 beca de matrícula completa + becas por necesidad de hasta £10,000",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés (IELTS)"
+   },
+   "deadline": {
+    "label": "27 ene 2027",
+    "date": "2027-01-27",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Economía, CS, management",
+   "how_to_apply": "Ventana 17 ago 2026 – 27 ene 2027",
+   "notes": "Aplica junto con UCAS.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.st-andrews.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-warwick-wuges",
+   "kind": "beca",
+   "name": "Warwick – WUGES",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "En 2025: 6 completas, 148 al 50%, 103 al 25%; oferta mejorada en 2027",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, CS, matemáticas",
+   "how_to_apply": "Solicitud tras oferta de admisión",
+   "notes": "Probabilidad razonable de una media beca.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://warwick.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-lse-access-undergraduate-support",
+   "kind": "beca",
+   "name": "LSE – Access / Undergraduate Support",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Según necesidad",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "1 jun 2027",
+    "date": "2027-06-01",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Economía, management, finanzas",
+   "how_to_apply": "Formulario LSE",
+   "notes": "Ya en Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.lse.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-ucl-global-ug-westminster-full-intl-reach-oxford-cambridge",
+   "kind": "beca",
+   "name": "UCL Global UG / Westminster Full Intl / Reach Oxford / Cambridge Trust",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "completa",
+    "summary": "Completas (matrícula + vida) en las cuatro",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": true,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "UCAS + formularios propios",
+   "notes": "Ya en Licenciatura; aquí por completitud.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.ucl.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-dundee-global-excellence",
+   "kind": "beca",
+   "name": "Dundee – Global Excellence",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "£3,000/año",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "CS, ingeniería, negocios",
+   "how_to_apply": "Automática con la oferta",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.dundee.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-edinburgh-glasgow-becas-internacionales",
+   "kind": "beca",
+   "name": "Edinburgh / Glasgow – becas internacionales",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Parciales de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Portales propios",
+   "notes": "Edinburgh antes en Excluidas.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.ed.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-chevening",
+   "kind": "beca",
+   "name": "Chevening",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo máster.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.chevening.org",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-irlanda-trinity-college-dublin-global-excellence",
+   "kind": "beca",
+   "name": "Trinity College Dublin – Global Excellence",
+   "country": "Irlanda",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Hasta €5,000 (solo primer año)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "CS, economía, negocios",
+   "how_to_apply": "Portal TCD",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.tcd.ie",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-irlanda-ucd-global-excellence",
+   "kind": "beca",
+   "name": "UCD – Global Excellence",
+   "country": "Irlanda",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "50% o 100% de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "CS, negocios, ingeniería",
+   "how_to_apply": "Portal UCD",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.ucd.ie",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-finlandia-aalto-university-excellence-scholarship-bachelor",
+   "kind": "beca",
+   "name": "Aalto University – Excellence Scholarship (bachelor)",
+   "country": "Finlandia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "matricula_100",
+    "summary": "100% de matrícula por 3 años (no cubre vida)",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "22 ene 2027",
+    "date": "2027-01-22",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Data Science, Digital Systems, Business",
+   "how_to_apply": "Studyinfo.fi, 7–22 ene 2027",
+   "notes": "Fecha corta: solo 2 semanas.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.aalto.fi",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-finlandia-tampere-university-beca-bachelor",
+   "kind": "beca",
+   "name": "Tampere University – beca bachelor",
+   "country": "Finlandia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "50% de matrícula (matrícula base ~€10,000)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Ene 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Tecnología, CS",
+   "how_to_apply": "Studyinfo.fi",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.tuni.fi",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-finlandia-finland-scholarship",
+   "kind": "beca",
+   "name": "Finland Scholarship",
+   "country": "Finlandia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_terminada",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Programa cerrado en 2024.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.studyinfinland.fi",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-suecia-lund-university-global-scholarship",
+   "kind": "beca",
+   "name": "Lund University – Global Scholarship",
+   "country": "Suecia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "25–100% de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Ene–feb 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Universityadmissions.se + formulario Lund",
+   "notes": "Para bachelor solo en casos excepcionales.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.lunduniversity.lu.se",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-suecia-jonkoping-university-becas",
+   "kind": "beca",
+   "name": "Jönköping University – becas",
+   "country": "Suecia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "10–30% de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "2 may 2027",
+    "date": "2027-05-02",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Business, ingeniería, informática",
+   "how_to_apply": "Ventana 16 oct 2026 – 2 may 2027",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://ju.se",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-suecia-karlstad-lofbergs-scholarship",
+   "kind": "beca",
+   "name": "Karlstad – Löfbergs Scholarship",
+   "country": "Suecia",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "parcial",
+    "summary": "SEK 100,000",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Ene 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Incluye bachelor CS – IA",
+   "how_to_apply": "Portal Karlstad",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.kau.se",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-dinamarca-sdu-danish-government-scholarship-bsc-software-engineering-v",
+   "kind": "beca",
+   "name": "SDU – Danish Government Scholarship (BSc Software Engineering, Vejle)",
+   "country": "Dinamarca",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "matricula_100",
+    "summary": "Matrícula completa por 3 años",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "15 mar 2027",
+    "date": "2027-03-15",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Software Engineering",
+   "how_to_apply": "uniTEST + entrevista",
+   "notes": "Encaje directo con CS.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.sdu.dk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-noruega-contexto-sin-becas-para-pregrado",
+   "kind": "contexto_pais",
+   "name": "Contexto: sin becas para pregrado",
+   "country": "Noruega",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica",
+    "summary": "Cobra matrícula a no-UE desde 2023 sin becas equivalentes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Descartable.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.studyinnorway.no",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-estonia-university-of-tartu-becas-de-matricula",
+   "kind": "beca",
+   "name": "University of Tartu – becas de matrícula",
+   "country": "Estonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "25 / 50 / 100% por semestre",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "CS, economía",
+   "how_to_apply": "DreamApply",
+   "notes": "Matrícula Estonia €1,660–7,500/año: barata.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://ut.ee",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-estonia-taltech-becas",
+   "kind": "beca",
+   "name": "TalTech – becas",
+   "country": "Estonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "30–100% de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "1 abr 2027",
+    "date": "2027-04-01",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "CS, ingeniería, business IT",
+   "how_to_apply": "DreamApply",
+   "notes": "Fuerte en tech.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://taltech.ee",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-estonia-tallinn-university-descuentos",
+   "kind": "beca",
+   "name": "Tallinn University – descuentos",
+   "country": "Estonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Descuentos de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "DreamApply",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.tlu.ee",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-turquia-turkiye-burslar",
+   "kind": "beca",
+   "name": "Türkiye Bursları",
+   "country": "Turquía",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "completa",
+    "summary": "Matrícula, estipendio, residencia, vuelo, seguro y año de turco",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Turco (año preparatorio)"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Portal Türkiye Bursları",
+   "notes": "Ya en Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.turkiyeburslari.gov.tr",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-turquia-koc-university-becas-de-merito",
+   "kind": "beca",
+   "name": "Koç University – becas de mérito",
+   "country": "Turquía",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "25–100% de matrícula automático por 4 años",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "CS, economía, business",
+   "how_to_apply": "Con la admisión",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.ku.edu.tr",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-turquia-sabanc-university-merito",
+   "kind": "beca",
+   "name": "Sabancı University – mérito",
+   "country": "Turquía",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "Becas de mérito",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "CS, ingeniería, management",
+   "how_to_apply": "Con la admisión",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.sabanciuniv.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-turquia-bilkent-diyanet",
+   "kind": "beca",
+   "name": "Bilkent / Diyanet",
+   "country": "Turquía",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Ver Licenciatura",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / turco"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": null,
+   "notes": "Ya en Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.bilkent.edu.tr",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-belgica-contexto-matricula-no-ue-vlir-uos",
+   "kind": "contexto_pais",
+   "name": "Contexto: matrícula no-UE + VLIR-UOS",
+   "country": "Bélgica",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "contexto",
+    "summary": "Matrícula no-UE ~€3,000–7,000/año",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Neerlandés / francés / inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": null,
+   "notes": "VLIR-UOS ya en Licenciatura.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.studyinflanders.be",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-portugal-porto-catolica-becas-de-merito",
+   "kind": "beca",
+   "name": "Porto / Católica – becas de mérito",
+   "country": "Portugal",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Matrícula Porto €3,500–16,500; Católica con premios por mérito",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Portugués / inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, gestión, ingeniería",
+   "how_to_apply": "Portales propios",
+   "notes": null,
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.up.pt",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-suiza-epfl-ginebra-ayudas",
+   "kind": "beca",
+   "name": "EPFL / Ginebra – ayudas",
+   "country": "Suiza",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "EPFL: ayuda social solo desde el 2.º año; Ginebra: becas de pregrado limitadas",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Francés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, CS",
+   "how_to_apply": "Portales propios",
+   "notes": "Matrícula baja, vida muy cara.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.epfl.ch",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-hungria-stipendium-hungaricum",
+   "kind": "beca",
+   "name": "Stipendium Hungaricum",
+   "country": "Hungría",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "completa",
+    "summary": null,
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Nicaragua no es país socio.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://stipendiumhungaricum.hu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-rumania-becas-de-gobierno-mfa-y-equivalentes",
+   "kind": "beca",
+   "name": "Becas de gobierno (MFA y equivalentes)",
+   "country": "Rumanía / Eslovaquia / Grecia / Serbia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "completa",
+    "summary": "Matrícula + estipendio + residencia",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": true,
+    "meals": null,
+    "monthly_stipend": true,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Idioma local (año preparatorio)"
+   },
+   "deadline": {
+    "label": "Ver Licenciatura",
+    "date": null,
+    "confidence": "por verificar"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Embajadas / ministerios",
+   "notes": "Ya en Licenciatura.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://www.studyinromania.gov.ro",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "por verificar"
+   }
+  },
+  {
+   "slug": "eu-chequia-becas-de-gobierno-paises-en-desarrollo",
+   "kind": "beca",
+   "name": "Becas de gobierno – países en desarrollo",
+   "country": "Chequia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": "Matrícula + estipendio, solo máster/doctorado",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": "Checo / inglés"
+   },
+   "deadline": {
+    "label": "30 sep 2026 (cerrada)",
+    "date": "2026-09-30",
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "2027/28: solo 13 países. De Centroamérica entran Guatemala y Honduras; Nicaragua no.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-europa-varios-erasmus-mundus-rotary-global-grant",
+   "kind": "beca",
+   "name": "Erasmus Mundus / Rotary Global Grant",
+   "country": "Europa (varios)",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo máster; para un futuro posgrado.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.eacea.ec.europa.eu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-austria-contexto-universidades-publicas",
+   "kind": "contexto_pais",
+   "name": "Contexto: universidades públicas",
+   "country": "Austria",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "contexto",
+    "summary": "No-UE paga ~€726.72/semestre en públicas. La exención es solo para la lista LDC de la OCDE; Nicaragua es renta media-baja, no LDC",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán mayormente en pregrado"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "TU Wien, Viena, Graz (CS, economía)",
+   "how_to_apply": "Solicitud directa a cada universidad",
+   "notes": "Muy barata aun sin beca (~€1,450/año). El idioma es la barrera.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.bmfwf.gv.at/en/science/studying/tuition-fees.html",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-austria-afro-asiatisches-institut-one-world-scholarship",
+   "kind": "beca",
+   "name": "Afro-Asiatisches Institut – One World Scholarship",
+   "country": "Austria",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": "Parcial, hasta ~€550/mes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": "Alemán / inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Para latinoamericanos ya en Austria, pero solo máster/doctorado.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.aai-salzburg.at",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-polonia-nawa-banach-poland-my-first-choice",
+   "kind": "beca",
+   "name": "NAWA – Banach / Poland My First Choice",
+   "country": "Polonia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": "Exención + PLN 2,000–2,500/mes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": "Polaco / inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Solo máster. Anotar para después de la licenciatura.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://nawa.gov.pl/en/students/foreign-students",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-polonia-jagiellonian-university-fondo-prof-franciszek-ziejka",
+   "kind": "beca",
+   "name": "Jagiellonian University – Fondo Prof. Franciszek Ziejka",
+   "country": "Polonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Reducción de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": "Menor de 26",
+    "language": "Polaco"
+   },
+   "deadline": {
+    "label": "9 feb 2027",
+    "date": "2027-02-09",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Programas en polaco",
+   "how_to_apply": "Solicitud a la universidad",
+   "notes": "Para quien no puede seguir estudiando en su país por la situación política; menores de 26. Verificar si aplica a primer ingreso.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://en.uj.edu.pl",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-lituania-mykolas-romeris-university-exencion-de-matricula-bachelor",
+   "kind": "beca",
+   "name": "Mykolas Romeris University – exención de matrícula bachelor",
+   "country": "Lituania",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "matricula_100",
+    "summary": "100% de matrícula toda la carrera",
+    "tuition_pct": 100,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "~jul 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Derecho, negocios, informática",
+   "how_to_apply": "Con la admisión",
+   "notes": "Solo países de una lista que fija el rector cada año (antes Colombia, Argentina…). Preguntar si incluye Nicaragua.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.mruni.eu/en/funding-and-scholarships",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-lituania-becas-estatales-lituanas",
+   "kind": "beca",
+   "name": "Becas estatales lituanas",
+   "country": "Lituania",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica",
+    "summary": "€490–592/mes",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Para máster o estancias cortas, no licenciatura completa.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://smpf.lrv.lt/en/programmes-we-administer/state-scholarships/",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-letonia-contexto-matricula",
+   "kind": "contexto_pais",
+   "name": "Contexto: matrícula",
+   "country": "Letonia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "contexto",
+    "summary": "Bachelor: menos de €1,600/año en general",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / letón"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Informática, negocios",
+   "how_to_apply": "Universidades directamente",
+   "notes": "De lo más barato de la UE.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.studyinlatvia.lv",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-letonia-beca-estatal-de-letonia-viaa",
+   "kind": "beca",
+   "name": "Beca estatal de Letonia (VIAA)",
+   "country": "Letonia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "estipendio",
+    "summary": "€500/mes (bachelor, desde el 2.º año)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": {
+     "amount": 500,
+     "currency": "EUR"
+    },
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / letón"
+   },
+   "deadline": {
+    "label": "~1 abr 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Cualquiera",
+   "how_to_apply": "Portal VIAA (convocatoria feb–abr)",
+   "notes": "Solo ~39 países con convenio; de Latinoamérica aparecían México y Perú. Nicaragua probablemente no.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-letonia-stockholm-school-of-economics-in-riga",
+   "kind": "beca",
+   "name": "Stockholm School of Economics in Riga",
+   "country": "Letonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "Matrícula €7,600/año; hasta 10 becas Marcus Storch (parcial o total, 1.er año)",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía y negocios",
+   "how_to_apply": "Con la admisión",
+   "notes": "Escuela top de negocios en los Bálticos.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://sseriga.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-letonia-transport-and-telecommunication-institute-tsi",
+   "kind": "beca",
+   "name": "Transport and Telecommunication Institute (TSI)",
+   "country": "Letonia",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Descuentos de hasta 20%; becas 50–100% solo para letones",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Informática, telecom",
+   "how_to_apply": "Formulario TSI",
+   "notes": "Pequeña.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://tsi.lv",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-eslovenia-ad-futura-y-becas-de-gobierno",
+   "kind": "beca",
+   "name": "Ad futura y becas de gobierno",
+   "country": "Eslovenia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Para extranjeros solo máster. Todos los estudiantes pagan matrícula.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://srips-rs.si/en/scholarships/ad-futura-scholarships",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-croacia-becas-bilaterales-contexto-de-matricula",
+   "kind": "beca",
+   "name": "Becas bilaterales + contexto de matrícula",
+   "country": "Croacia",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica",
+    "summary": "Matrícula internacional ~€1,000–6,000/año (técnicas)",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Croata / inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Las becas bilaterales son de 1–2 semestres por nominación, no carrera completa.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.studyincroatia.hr",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-chipre-university-of-cyprus-becas-para-no-ue",
+   "kind": "beca",
+   "name": "University of Cyprus – becas para no-UE",
+   "country": "Chipre",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "13 becas del 50% de matrícula (matrícula ~€6,834/año), renovables",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Griego (B2)"
+   },
+   "deadline": {
+    "label": "Primavera 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias (excepto medicina)",
+   "how_to_apply": "Convocatoria UCY",
+   "notes": "Requiere griego: poco realista.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.ucy.ac.cy",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-malta-university-of-malta-exenciones-no-ue",
+   "kind": "beca",
+   "name": "University of Malta – exenciones no-UE",
+   "country": "Malta",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "40–100% de matrícula, sobre todo posgrado; hubo becas para el curso de fundación",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Ingeniería, ICT, negocios",
+   "how_to_apply": "International Office",
+   "notes": "Para licenciatura casi no hay; verificar las becas del curso de fundación (ISFS).",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.um.edu.mt/study/feesfunding",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-luxemburgo-universite-du-luxembourg-contexto",
+   "kind": "contexto_pais",
+   "name": "Université du Luxembourg – contexto",
+   "country": "Luxemburgo",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "contexto",
+    "summary": "Misma matrícula para internacionales (~€800/año en bachelor); becas grandes solo de máster",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Francés / alemán / inglés"
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Informática, economía, finanzas",
+   "how_to_apply": "Portal uni.lu",
+   "notes": "Matrícula baja, pero vivir es muy caro.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "contexto"
+   ],
+   "source": {
+    "url": "https://www.uni.lu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-belgica-matricula-reducida-para-paises-en-desarrollo-flandes",
+   "kind": "beca",
+   "name": "Matrícula reducida para países en desarrollo (Flandes)",
+   "country": "Bélgica",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Matrícula baja de ~€4,175 a ~€835 para ciertos países",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés / neerlandés"
+   },
+   "deadline": {
+    "label": "1 mar 2027 (KU Leuven no-EEE)",
+    "date": "2027-03-01",
+    "confidence": "estimada"
+   },
+   "fields_fit": "CS, ingeniería, economía (KU Leuven, Gante)",
+   "how_to_apply": "Con la admisión",
+   "notes": "Verificar si Nicaragua está en la lista de la universidad.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.kuleuven.be",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-portugal-catolica-lisbon-merit-scholarships",
+   "kind": "beca",
+   "name": "Católica-Lisbon – Merit Scholarships",
+   "country": "Portugal",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Automáticas por nota; más de la mitad de los alumnos la recibe",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Por rondas (última 11 ago 2027)",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Management, Economía",
+   "how_to_apply": "Admisión + examen de matemáticas de nivel alto",
+   "notes": "Top en negocios. Aplicar en las primeras rondas.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://clsbe.lisboa.ucp.pt",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-portugal-nova-sbe-becas-de-bachelor",
+   "kind": "beca",
+   "name": "Nova SBE – becas de bachelor",
+   "country": "Portugal",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "Mérito y movilidad social",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Por rondas",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Economía, management",
+   "how_to_apply": "Programa SUPERNOVA para no-UE",
+   "notes": "Varias becas son solo para portugueses o países lusófonos.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.novasbe.unl.pt/en/programs/scholarships-funding/bachelors",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-bulgaria-american-university-in-bulgaria-aubg",
+   "kind": "beca",
+   "name": "American University in Bulgaria (AUBG)",
+   "country": "Bulgaria",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial_hasta_100",
+    "summary": "Mérito hasta 40% (algunas al 100%) + necesidad hasta 20%",
+    "tuition_pct": null,
+    "tuition_pct_max": 100,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "1 mar 2027",
+    "date": "2027-03-01",
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Business, CS, economía (liberal arts)",
+   "how_to_apply": "Solicitud antes del 1 mar; formulario de ayuda antes del 15 mar",
+   "notes": "Antes en Excluidas; ahora entra como parcial.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.aubg.edu",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-university-of-hull-international-ug-fee-waiver-latam",
+   "kind": "beca",
+   "name": "University of Hull – International UG Fee Waiver (LATAM)",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "parcial",
+    "summary": "£2,000/año",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "Con la admisión",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Automática para países de la lista",
+   "notes": "Pequeña; verificar que Nicaragua está en la lista.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.hull.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-reino-unido-uwe-bristol-latin-american-undergraduate-scholarship",
+   "kind": "beca",
+   "name": "UWE Bristol – Latin American Undergraduate Scholarship",
+   "country": "Reino Unido",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Históricamente exención de matrícula",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "verificar",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Inglés"
+   },
+   "deadline": {
+    "label": "~31 may 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Portal UWE",
+   "notes": "Fuente desactualizada; confirmar si sigue vigente.",
+   "status": "verificar",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.uwe.ac.uk",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-espana-universidad-de-leon-talentunileon-grado",
+   "kind": "beca",
+   "name": "Universidad de León – TalentUniLeon (grado)",
+   "country": "España",
+   "region": "Europa",
+   "scope": "institucional",
+   "layer_label": "Universidad",
+   "coverage": {
+    "type": "varia",
+    "summary": "Becas de excelencia para alumnos internacionales de grado",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Español"
+   },
+   "deadline": {
+    "label": "~jun 2027",
+    "date": null,
+    "confidence": "estimada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Convocatoria anual",
+   "notes": "Difundida en la Feria de Becas de Europa para nicaragüenses.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.unileon.es",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "estimada"
+   }
+  },
+  {
+   "slug": "eu-nicaragua-ue-feria-de-becas-de-europa-delegacion-de-la-ue-en-nicaragua",
+   "kind": "beca",
+   "name": "Feria de Becas de Europa – Delegación de la UE en Nicaragua",
+   "country": "Nicaragua (UE)",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "varia",
+    "summary": "Reúne las becas de la UE y sus Estados miembros para nicaragüenses",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Varios"
+   },
+   "deadline": {
+    "label": "Anual (nov)",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Seguir la página de la Delegación de la UE",
+   "notes": "Canal oficial; buena para descubrir convocatorias nuevas.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.eeas.europa.eu/delegations/nicaragua",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-francia-fundacion-lopez-mayer-via-embajada-de-francia",
+   "kind": "beca",
+   "name": "Fundación López-Mayer (vía Embajada de Francia)",
+   "country": "Francia",
+   "region": "Europa",
+   "scope": "privada",
+   "layer_label": "Fundación / organización",
+   "coverage": {
+    "type": "varia",
+    "summary": "3 becas al año para nicaragüenses destacados",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Francés"
+   },
+   "deadline": {
+    "label": "~abr 2027",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Embajada de Francia en Nicaragua",
+   "notes": "Ya en Licenciatura. Exclusiva para nicaragüenses.",
+   "status": "researching",
+   "tags": [
+    "europa-2027",
+    "ya-en-licenciatura"
+   ],
+   "source": {
+    "url": "https://ni.ambafrance.org",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-alemania-daad-oficina-regional-costa-rica",
+   "kind": "beca",
+   "name": "DAAD – oficina regional (Costa Rica)",
+   "country": "Alemania",
+   "region": "Europa",
+   "scope": "gobierno_regional",
+   "layer_label": "Institución pública / regional",
+   "coverage": {
+    "type": "varia",
+    "summary": "Orientación sobre becas en Alemania",
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "si",
+    "level": "licenciatura",
+    "age_limit": null,
+    "language": "Alemán / inglés"
+   },
+   "deadline": {
+    "label": "Todo el año",
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": "Varias",
+   "how_to_apply": "Contacto: daad@conare.ac.cr",
+   "notes": "Consultar opciones de pregrado y requisitos de Studienkolleg.",
+   "status": "researching",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.daad.de",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  },
+  {
+   "slug": "eu-espana-fundacion-carolina-maec-aecid-embajada-de-espana",
+   "kind": "beca",
+   "name": "Fundación Carolina / MAEC-AECID (Embajada de España)",
+   "country": "España",
+   "region": "Europa",
+   "scope": "gobierno",
+   "layer_label": "Gobierno",
+   "coverage": {
+    "type": "no_aplica_posgrado",
+    "summary": null,
+    "tuition_pct": null,
+    "tuition_pct_max": null,
+    "housing": null,
+    "meals": null,
+    "monthly_stipend": null,
+    "insurance": null,
+    "airfare": null
+   },
+   "eligibility": {
+    "nicaragua": "no",
+    "level": "posgrado",
+    "age_limit": null,
+    "language": null
+   },
+   "deadline": {
+    "label": null,
+    "date": null,
+    "confidence": "confirmada"
+   },
+   "fields_fit": null,
+   "how_to_apply": null,
+   "notes": "Posgrado; coordinadas por la Embajada de España en Nicaragua.",
+   "status": "descartada",
+   "tags": [
+    "europa-2027"
+   ],
+   "source": {
+    "url": "https://www.aecid.es",
+    "verified_at": "2026-11-28",
+    "verified_by": "Claude (investigación web)",
+    "confidence": "confirmada"
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-06",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Deutschlandstipendium – HU Berlin",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-alemania-deutschlandstipendium-hu-berlin",
+   "notes": "6 dic 2026",
+   "source": "https://www.hu-berlin.de"
+  },
+  {
+   "date": "2027-01-13",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Sciences Po – Becas Boutmy (pregrado)",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-francia-sciences-po-becas-boutmy-pregrado",
+   "notes": "13 ene 2027",
+   "source": "https://www.sciencespo.fr"
+  },
+  {
+   "date": "2027-01-15",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: UvA – Amsterdam Merit Scholarship (bachelor)",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-paises-bajos-uva-amsterdam-merit-scholarship-bachelor",
+   "notes": "15 ene / 1 mar 2027",
+   "source": "https://www.uva.nl"
+  },
+  {
+   "date": "2027-01-22",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Aalto University – Excellence Scholarship (bachelor)",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "alta",
+   "related": "eu-finlandia-aalto-university-excellence-scholarship-bachelor",
+   "notes": "22 ene 2027",
+   "source": "https://www.aalto.fi"
+  },
+  {
+   "date": "2027-01-27",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: St Andrews – International Excellence + necesidad",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "alta",
+   "related": "eu-reino-unido-st-andrews-international-excellence-necesidad",
+   "notes": "27 ene 2027",
+   "source": "https://www.st-andrews.ac.uk"
+  },
+  {
+   "date": "2027-02-01",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Maastricht – UM NL Global Studies Scholarship",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-paises-bajos-maastricht-um-nl-global-studies-scholarship",
+   "notes": "1 feb 2027",
+   "source": "https://www.maastrichtuniversity.nl"
+  },
+  {
+   "date": "2027-02-09",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Jagiellonian University – Fondo Prof. Franciszek Ziejka",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-polonia-jagiellonian-university-fondo-prof-franciszek-ziejka",
+   "notes": "9 feb 2027",
+   "source": "https://en.uj.edu.pl"
+  },
+  {
+   "date": "2027-03-01",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Matrícula reducida para países en desarrollo (Flandes)",
+   "type": "deadline",
+   "confidence": "estimada",
+   "priority": "media",
+   "related": "eu-belgica-matricula-reducida-para-paises-en-desarrollo-flandes",
+   "notes": "1 mar 2027 (KU Leuven no-EEE)",
+   "source": "https://www.kuleuven.be"
+  },
+  {
+   "date": "2027-03-01",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: American University in Bulgaria (AUBG)",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "alta",
+   "related": "eu-bulgaria-american-university-in-bulgaria-aubg",
+   "notes": "1 mar 2027",
+   "source": "https://www.aubg.edu"
+  },
+  {
+   "date": "2027-03-15",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: SDU – Danish Government Scholarship (BSc Software Engineering, Vejle)",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "alta",
+   "related": "eu-dinamarca-sdu-danish-government-scholarship-bsc-software-engineering-v",
+   "notes": "15 mar 2027",
+   "source": "https://www.sdu.dk"
+  },
+  {
+   "date": "2027-03-31",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Deutschlandstipendium – Univ. Freiburg",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-alemania-deutschlandstipendium-univ-freiburg",
+   "notes": "31 mar 2027",
+   "source": "https://uni-freiburg.de"
+  },
+  {
+   "date": "2027-04-01",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: TalTech – becas",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "alta",
+   "related": "eu-estonia-taltech-becas",
+   "notes": "1 abr 2027",
+   "source": "https://taltech.ee"
+  },
+  {
+   "date": "2027-04-20",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: LUISS – becas para no-UE",
+   "type": "deadline",
+   "confidence": "estimada",
+   "priority": "media",
+   "related": "eu-italia-luiss-becas-para-no-ue",
+   "notes": "~20 abr 2027",
+   "source": "https://www.luiss.edu"
+  },
+  {
+   "date": "2027-05-02",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Jönköping University – becas",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-suecia-jonkoping-university-becas",
+   "notes": "2 may 2027",
+   "source": "https://ju.se"
+  },
+  {
+   "date": "2027-05-05",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: Comillas – reducciones de matrícula",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-espana-comillas-reducciones-de-matricula",
+   "notes": "5 may 2027",
+   "source": "https://www.comillas.edu"
+  },
+  {
+   "date": "2027-06-01",
+   "end_date": null,
+   "time": null,
+   "title": "Cierre beca: LSE – Access / Undergraduate Support",
+   "type": "deadline",
+   "confidence": "confirmada",
+   "priority": "media",
+   "related": "eu-reino-unido-lse-access-undergraduate-support",
+   "notes": "1 jun 2027",
+   "source": "https://www.lse.ac.uk"
+  }
+ ]
+}

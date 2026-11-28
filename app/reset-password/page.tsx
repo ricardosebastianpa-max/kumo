@@ -20,7 +20,7 @@ function Form() {
     if (r.error) { setErr("El enlace venció o ya se usó. Pide uno nuevo."); setState("idle"); return; }
     setState("done");
   };
-  if (state === "done") return (<div className="grid gap-4" role="status"><Kumo state="celebrating" size={110} /><h1 className="text-3xl">Listo, ya tienes contraseña nueva</h1><a href="/login" className="btn3d w-fit rounded-2xl bg-brand px-5 py-3 font-extrabold text-brand-ink [--edge:var(--brand-deep)]">Entrar</a></div>);
+  if (state === "done") return (<div className="grid gap-4" role="status"><Kumo state="celebrating" size={110} /><h1 className="text-3xl">Listo, ya tienes contraseña nueva</h1><a href="/login" className="btn3d w-fit rounded-2xl bg-brand px-5 py-3 font-semibold text-brand-ink [--edge:var(--brand-deep)]">Entrar</a></div>);
   return (
     <form onSubmit={submit} className="grid gap-4">
       <Kumo state="awake" size={96} />

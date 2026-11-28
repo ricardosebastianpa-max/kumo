@@ -9,6 +9,9 @@ import { Kumo } from "@/components/kumo";
 import { CopilotBubble } from "@/components/client/copilot-bubble";
 import { aiStatus } from "@/lib/server/ai";
 
+/** AI calls (copilot, coach) can take longer than the default function limit. */
+export const maxDuration = 60;
+
 /** App shell: a real sidebar on desktop (logo, space, navigation), a compact top bar + bottom tabs on phones. */
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const ctx = await requireWorkspace();
@@ -17,8 +20,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const [th, tc] = await Promise.all([getTranslations("home"), getTranslations("common")]);
   const brand = (
     <Link href="/app" className="flex min-h-11 items-center gap-2">
-      <Kumo size={30} className="text-ink" />
-      <span className="font-display text-xl">Kumo</span>
+      <Kumo size={36} />
+      <span className="font-display text-2xl">Kumo</span>
     </Link>
   );
   return (
